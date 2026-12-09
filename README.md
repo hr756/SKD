@@ -6,6 +6,7 @@ Secure Key Distribution in NoC against Hardware Trojan-based Eavesdropping Attac
 git clone https://github.com/gem5/gem5.git
 cd gem5
 git checkout f5c5a6e
+```
 
 ## 2. build
 docker run --rm \
